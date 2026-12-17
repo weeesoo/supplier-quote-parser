@@ -1,0 +1,14 @@
+﻿Supplier,Delta Foods LLC
+Quotation,DF-2026-77
+Currency,USD
+Terms,EXW Alexandria
+Valid until,05/01/2027
+
+Item code,Description,Unit,Net weight (kg),Price per kg (USD),MOQ (kg),Lead time
+DF-101,Black pepper whole,kg,,6.90,1000,14 days
+DF-102,Cumin ground,kg,,4.70,1000,14 days
+DF-103,Cinnamon sticks,kg,,4.30,1000,21 days
+DF-104,Ginger ground,kg,,3.60,1000,21 days
+DF-105,Turmeric ground,kg,,2.50,1000,14 days
+
+"Prices EXW Alexandria warehouse, packing included."

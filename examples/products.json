@@ -1,0 +1,40 @@
+{
+  "_note": "Maps the same product across suppliers, in Arabic and English. Without this file the parser falls back to fuzzy name matching.",
+  "products": [
+    {
+      "id": "black-pepper",
+      "name_en": "Black pepper, whole",
+      "name_ar": "فلفل أسود حبة",
+      "category": "spices",
+      "aliases": ["فلفل أسود", "فلفل اسود", "black pepper", "pepper black", "pepper"]
+    },
+    {
+      "id": "cumin",
+      "name_en": "Cumin, ground",
+      "name_ar": "كمون مطحون",
+      "category": "spices",
+      "aliases": ["كمون", "cumin", "cumin powder"]
+    },
+    {
+      "id": "cinnamon",
+      "name_en": "Cinnamon sticks",
+      "name_ar": "قرفة عيدان",
+      "category": "spices",
+      "aliases": ["قرفة", "قرفه", "cinnamon", "cinnamon sticks"]
+    },
+    {
+      "id": "ginger",
+      "name_en": "Ginger, ground",
+      "name_ar": "زنجبيل مطحون",
+      "category": "spices",
+      "aliases": ["زنجبيل", "ginger", "ginger powder"]
+    },
+    {
+      "id": "turmeric",
+      "name_en": "Turmeric, ground",
+      "name_ar": "كركم مطحون",
+      "category": "spices",
+      "aliases": ["كركم", "turmeric", "turmeric powder"]
+    }
+  ]
+}

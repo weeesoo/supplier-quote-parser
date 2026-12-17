@@ -1,0 +1,27 @@
+{
+  "_note": "Sample assumptions for the demo. Replace the FX rates, fees and order size with your own before using this on a real order.",
+  "base_currency": "EGP",
+  "fx_rates": {
+    "EGP": 1.0,
+    "USD": 48.5,
+    "SAR": 12.95,
+    "AED": 13.2,
+    "EUR": 52.6
+  },
+  "shipment": {
+    "order_kg": 5000,
+    "freight_per_cbm_usd": 120.0,
+    "freight_per_kg_usd": 0.55,
+    "insurance_pct": 0.005,
+    "clearance_fee": 18000.0,
+    "inland_fee": 4500.0,
+    "inspection_fee": 2500.0,
+    "losses_pct": 0.02
+  },
+  "duty": {
+    "default": 0.05,
+    "by_category": {
+      "spices": 0.02
+    }
+  }
+}
